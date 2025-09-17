@@ -2,6 +2,8 @@
 
 A modern Android application built with Jetpack Compose that displays a list of users fetched from a REST API using Retrofit and Kotlin Coroutines, following the MVVM architecture pattern.
 
+<img src="preview/preview.png" width="500em" />
+
 ## API
 
 The app fetches user data from [JSONPlaceholder](https://jsonplaceholder.typicode.com/):
